@@ -29,7 +29,10 @@
 
 ### 🚀 About Me
 
-Computer Science undergraduate with hands-on experience in **Python, Machine Learning, Data Analytics**, and **Large Language Models (LLMs)**. Experienced in building **RAG-based systems, prompt engineering, agentic workflows**, and full-stack web applications. Passionate about solving complex problems through data-driven AI systems.
+Computer Science student with hands-on experience in full-stack web development and building AI-powered applications.
+Skilled in developing full-stack applications, AI-powered solutions, RESTful APIs, and scalable backend services with
+seamless frontend-backend integration. Passionate about building data-driven, AI-powered solutions while continuously
+learning emerging technologies.
 
 ```python
 class Susmitha:
