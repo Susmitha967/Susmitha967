@@ -17,9 +17,9 @@
   <a href="mailto:jillellasusmitha24@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://susmitha967.github.io/" target="_blank">
+  <!-- <a href="https://susmitha967.github.io/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-06B6D4?style=for-the-badge&logo=firefox-browser&logoColor=white" alt="Portfolio" />
-  </a>
+  </a> -->
   <a href="https://github.com/Susmitha967" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-Susmitha967-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
